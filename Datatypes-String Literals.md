@@ -9,7 +9,11 @@ To write a Python program to read a string from the user and then print it.
 3. Print the value stored in the variable.
 
 ## 🧾 Program
+men_stepped_on_the_moon=int(input())
+print(men_stepped_on_the_moon)
 
 ## Output
+<img width="966" height="582" alt="image" src="https://github.com/user-attachments/assets/f68c42c3-02b7-4c11-93b1-0fbc2ae537d8" />
 
 ## Result
+Successfully wrote a Python program to read a string from the user and then print it.
